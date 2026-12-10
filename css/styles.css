@@ -629,7 +629,12 @@ main:focus { outline: none; }
 .cap__icon .icon { width: 24px; height: 24px; }
 .cap__title { font-size: 22px; letter-spacing: -.02em; }
 .cap__text { color: var(--text-muted); font-size: 15.5px; text-wrap: pretty; flex: 1; }
-.cap .chips { padding-top: 4px; }
+.cap__proof {
+  display: flex; flex-direction: column; gap: 4px;
+  padding-top: 14px; border-top: 1px solid var(--divider);
+  font-size: 14.5px; line-height: 1.55; text-wrap: pretty;
+}
+.cap__proof-label { font-size: 12.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-text); }
 .caps__note {
   display: flex; align-items: flex-start; gap: 12px; margin-top: 16px;
   padding: 16px 20px; border-radius: var(--radius-md);
