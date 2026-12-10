@@ -59,7 +59,7 @@
         }
       })();
     </script>
-    <link rel="stylesheet" href="css/styles.css?v=20261207" />
+    <link rel="stylesheet" href="css/styles.css?v=20261210" />
     <script type="module" src="js/main.js?v=20261207"></script>
     <script type="application/ld+json">
       {
@@ -1227,8 +1227,8 @@
                 </p>
                 <h3 class="project__title" id="notepay-title">NotePay</h3>
                 <p class="project__desc">
-                  Gestão de despesas corporativas usada por mais de 20 grandes empresas. Como cofundador, defini a
-                  arquitetura, construí do zero a plataforma web e o app mobile e liderei o time. Com IA, o app lê a
+                  Gestão de despesas corporativas usada por mais de 20 grandes empresas. Como cofundador e tech lead,
+                  defini a arquitetura e construí do zero a API, a plataforma web e o app mobile. Com IA, o app lê a
                   nota fiscal e preenche a despesa sozinho.
                 </p>
                 <div class="project__actions">
@@ -1273,6 +1273,9 @@
                 </dl>
                 <ul class="chips" role="list" aria-label="Tecnologias do projeto">
                   <li class="chip">
+                    <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-nodedotjs" /></svg>Node.js
+                  </li>
+                  <li class="chip">
                     <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-nextdotjs" /></svg>Next.js
                   </li>
                   <li class="chip">
@@ -1305,11 +1308,11 @@
 
       <section class="section container" id="atuacao" aria-labelledby="atuacao-title">
         <header class="section-head" data-reveal>
-          <p class="eyebrow">Atuação full stack</p>
-          <h2 class="section-title" id="atuacao-title">Do banco de dados à loja de apps.</h2>
+          <p class="eyebrow">Atuação</p>
+          <h2 class="section-title" id="atuacao-title">Entrego a funcionalidade inteira, não só uma parte dela.</h2>
           <p class="section-lead">
-            Trabalho nas três camadas de um produto e entendo como uma decisão em uma afeta as outras. Isso encurta o
-            caminho entre a ideia e a entrega.
+            Assumo uma demanda da modelagem dos dados até a publicação, sem passar o bastão entre times. O resultado é
+            menos alinhamento, menos retrabalho e entregas mais rápidas.
           </p>
         </header>
         <div class="caps">
@@ -1319,29 +1322,13 @@
             ></span>
             <h3 class="cap__title">Back-end e APIs</h3>
             <p class="cap__text">
-              APIs REST e GraphQL em Node.js, modelagem de dados em MongoDB, eventos em tempo real com Socket.IO e
-              integrações com SAP e OpenAI.
+              Modelo os dados, desenho as APIs e cuido do que acontece em tempo real, das integrações com outros
+              sistemas e da infraestrutura.
             </p>
-            <ul class="chips" role="list" aria-label="Principais tecnologias">
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-nodedotjs" /></svg>Node.js
-              </li>
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-express" /></svg>Express
-              </li>
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-nestjs" /></svg>NestJS
-              </li>
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-mongodb" /></svg>MongoDB
-              </li>
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-socketdotio" /></svg>Socket.IO
-              </li>
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-graphql" /></svg>GraphQL
-              </li>
-            </ul>
+            <p class="cap__proof">
+              <span class="cap__proof-label">Exemplo real</span>Na FlashDog, uma API em Node.js com eventos em tempo
+              real sustenta cerca de 2.500 corridas por mês.
+            </p>
           </article>
           <article class="cap" data-reveal style="--d: 80ms">
             <span class="cap__icon"
@@ -1349,26 +1336,13 @@
             ></span>
             <h3 class="cap__title">Web</h3>
             <p class="cap__text">
-              Aplicações em React e Next.js com SSR, ISR e Server Components, design systems acessíveis e foco em
-              performance e Core Web Vitals.
+              Crio interfaces rápidas, acessíveis e fáceis de evoluir, do design system à página pública que precisa
+              aparecer bem no Google.
             </p>
-            <ul class="chips" role="list" aria-label="Principais tecnologias">
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-react" /></svg>React
-              </li>
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-nextdotjs" /></svg>Next.js
-              </li>
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-typescript" /></svg>TypeScript
-              </li>
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-tailwindcss" /></svg>Tailwind CSS
-              </li>
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-storybook" /></svg>Storybook
-              </li>
-            </ul>
+            <p class="cap__proof">
+              <span class="cap__proof-label">Exemplo real</span>Na NotePay, deixei a plataforma até 40% mais rápida com
+              otimização de bundle, code splitting e lazy loading.
+            </p>
           </article>
           <article class="cap" data-reveal style="--d: 160ms">
             <span class="cap__icon"
@@ -1376,31 +1350,20 @@
             ></span>
             <h3 class="cap__title">Mobile</h3>
             <p class="cap__text">
-              Apps em React Native com Expo publicados na App Store e no Google Play, com CI/CD, EAS Build e
-              atualizações OTA.
+              Levo o app da primeira tela até a App Store e o Google Play, com publicação automatizada e correções que
+              chegam sem esperar a revisão das lojas.
             </p>
-            <ul class="chips" role="list" aria-label="Principais tecnologias">
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-react" /></svg>React Native
-              </li>
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-expo" /></svg>Expo
-              </li>
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-firebase" /></svg>Firebase
-              </li>
-              <li class="chip">
-                <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-githubactions" /></svg>GitHub
-                Actions
-              </li>
-            </ul>
+            <p class="cap__proof">
+              <span class="cap__proof-label">Exemplo real</span>No Zé Delivery, desenvolvi os fluxos de checkout e
+              pós-compra de um app com milhões de usuários.
+            </p>
           </article>
         </div>
         <p class="caps__note" data-reveal>
           <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield-check" /></svg
           ><span
-            >Em todas as camadas: testes automatizados (Jest, Testing Library, Cypress), CI/CD, observabilidade
-            (Datadog, Sentry) e IA no fluxo de desenvolvimento.</span
+            >Em todo o ciclo, cuido da qualidade: testes automatizados, deploy contínuo, monitoramento em produção e IA
+            no fluxo de desenvolvimento para revisar e entregar mais rápido.</span
           >
         </p>
       </section>
@@ -1408,10 +1371,10 @@
       <section class="section container" id="stack" aria-labelledby="stack-title">
         <header class="section-head" data-reveal>
           <p class="eyebrow">Stack</p>
-          <h2 class="section-title" id="stack-title">Do banco de dados à interface, tudo conectado.</h2>
+          <h2 class="section-title" id="stack-title">As ferramentas por trás dessas entregas.</h2>
           <p class="section-lead">
-            Cada bolha é uma tecnologia que uso em produção, no back-end, na web e no mobile. Quanto maior a bolha, mais
-            experiência tenho com ela. Selecione uma bolha para ver as conexões ou arraste para brincar.
+            Cada bolha é uma tecnologia que já usei em produção, e o tamanho mostra meu nível de experiência. Toque ou
+            passe o mouse para ver onde usei cada uma e com quais ela se conecta.
           </p>
         </header>
         <div class="stack" data-reveal>
@@ -1663,9 +1626,9 @@
                 <p class="label">Conecta com</p>
                 <ul class="chips" role="list">
                   <li>
-                    <button type="button" class="chip chip--btn" data-pick="javascript">
-                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-javascript" /></svg
-                      >JavaScript
+                    <button type="button" class="chip chip--btn" data-pick="typescript">
+                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-typescript" /></svg
+                      >TypeScript
                     </button>
                   </li>
                   <li>
@@ -1674,9 +1637,9 @@
                     </button>
                   </li>
                   <li>
-                    <button type="button" class="chip chip--btn" data-pick="typescript">
-                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-typescript" /></svg
-                      >TypeScript
+                    <button type="button" class="chip chip--btn" data-pick="javascript">
+                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-javascript" /></svg
+                      >JavaScript
                     </button>
                   </li>
                   <li>
@@ -1685,14 +1648,8 @@
                     </button>
                   </li>
                   <li>
-                    <button type="button" class="chip chip--btn" data-pick="tailwind">
-                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-tailwindcss" /></svg
-                      >Tailwind CSS
-                    </button>
-                  </li>
-                  <li>
-                    <button type="button" class="chip chip--btn" data-pick="mui">
-                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-mui" /></svg>Material UI
+                    <button type="button" class="chip chip--btn" data-pick="redux">
+                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-redux" /></svg>Redux
                     </button>
                   </li>
                   <li>
@@ -1702,19 +1659,20 @@
                     </button>
                   </li>
                   <li>
-                    <button type="button" class="chip chip--btn" data-pick="testinglib">
-                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-testinglibrary" /></svg
-                      >Testing Library
+                    <button type="button" class="chip chip--btn" data-pick="mui">
+                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-mui" /></svg>Material UI
                     </button>
                   </li>
                   <li>
-                    <button type="button" class="chip chip--btn" data-pick="redux">
-                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-redux" /></svg>Redux
+                    <button type="button" class="chip chip--btn" data-pick="tailwind">
+                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-tailwindcss" /></svg
+                      >Tailwind CSS
                     </button>
                   </li>
                   <li>
-                    <button type="button" class="chip chip--btn" data-pick="graphql">
-                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-graphql" /></svg>GraphQL
+                    <button type="button" class="chip chip--btn" data-pick="styled">
+                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-styledcomponents" /></svg
+                      >Styled Components
                     </button>
                   </li>
                   <li>
@@ -1723,9 +1681,14 @@
                     </button>
                   </li>
                   <li>
-                    <button type="button" class="chip chip--btn" data-pick="styled">
-                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-styledcomponents" /></svg
-                      >Styled Components
+                    <button type="button" class="chip chip--btn" data-pick="testinglib">
+                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-testinglibrary" /></svg
+                      >Testing Library
+                    </button>
+                  </li>
+                  <li>
+                    <button type="button" class="chip chip--btn" data-pick="graphql">
+                      <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-graphql" /></svg>GraphQL
                     </button>
                   </li>
                   <li>
@@ -1786,7 +1749,7 @@
               "typescript": ["Zé Delivery", "Bosch", "NotePay", "FlashDog"],
               "javascript": ["Zé Delivery", "Bosch", "NotePay", "FlashDog", "Soufer", "Oxfield"],
               "nextjs": ["NotePay", "FlashDog"],
-              "node": ["FlashDog", "Soufer"],
+              "node": ["FlashDog", "NotePay", "Soufer"],
               "express": ["FlashDog", "Soufer"],
               "mongodb": ["FlashDog", "Soufer"],
               "socketio": ["FlashDog"],
@@ -1868,8 +1831,8 @@
               <header class="job__head">
                 <span class="job__mono" aria-hidden="true">Zé</span>
                 <div class="job__titles">
-                  <h3 class="job__role">Desenvolvedor Mobile Sênior (React Native)</h3>
-                  <p class="job__org">act digital · Cliente: Ambev (Zé Delivery)</p>
+                  <h3 class="job__role">Desenvolvedor Full Stack Sênior</h3>
+                  <p class="job__org">act digital · Cliente: Ambev (Zé Delivery) · App mobile em React Native</p>
                 </div>
                 <p class="job__tags">
                   <span class="pill-tag"
@@ -1880,11 +1843,11 @@
               <ul class="job__bullets">
                 <li>
                   Desenvolvi os fluxos de compra e pós-compra (checkout, rastreamento de pedido, suporte e cancelamento)
-                  na squad de Checkout do Zé Delivery, app com milhões de usuários ativos.
+                  em React Native e TypeScript, na squad de Checkout de um app com milhões de usuários ativos.
                 </li>
                 <li>
-                  Integrei APIs REST e GraphQL junto aos times de back-end, QA e produto e monitorei erros e performance
-                  em produção com Datadog e Dynatrace.
+                  Integrei APIs REST e GraphQL junto aos times de back-end, QA e produto, participando da definição de
+                  contratos e do tratamento de erros nos fluxos de pedido.
                 </li>
                 <li>
                   Corrigi bugs críticos no fluxo de mapa, integrei o atendimento via Zendesk ao app e evoluí a
@@ -1897,6 +1860,9 @@
                 <li>
                   Adotei Spec-Driven Development com agentes de IA no Cursor, acelerando em ~30% as entregas, a
                   validação de PRs e o code review.
+                </li>
+                <li>
+                  Instrumentei eventos com Segment e monitorei erros e performance em produção com Datadog e Dynatrace.
                 </li>
               </ul>
               <ul class="chips chips--soft" role="list" aria-label="Tecnologias">
@@ -1924,8 +1890,8 @@
               <header class="job__head">
                 <span class="job__mono" aria-hidden="true">B</span>
                 <div class="job__titles">
-                  <h3 class="job__role">Desenvolvedor Front-End Sênior (React)</h3>
-                  <p class="job__org">act digital · Cliente: Bosch</p>
+                  <h3 class="job__role">Desenvolvedor Full Stack Sênior</h3>
+                  <p class="job__org">act digital · Cliente: Bosch · Plataforma web corporativa em React</p>
                 </div>
                 <p class="job__tags">
                   <span class="pill-tag"
@@ -1935,12 +1901,17 @@
               </header>
               <ul class="job__bullets">
                 <li>
-                  Criei e documentei no Storybook o design system dos produtos internos da Bosch, com biblioteca de
-                  componentes React reutilizáveis e acessíveis (A11Y), até o go-live.
+                  Criei e documentei no Storybook o design system dos produtos internos da Bosch, com componentes React
+                  reutilizáveis e acessíveis (A11Y), padronizando a interface entre squads e acompanhando o projeto até
+                  o go-live.
                 </li>
                 <li>
-                  Desenvolvi interfaces em React e TypeScript para a plataforma web corporativa usada por times
-                  internos.
+                  Desenvolvi interfaces em React e TypeScript integradas às APIs REST da plataforma usada por times
+                  internos, em parceria direta com UX/UI e produto.
+                </li>
+                <li>
+                  Usei IA no dia a dia (Cursor, GitHub Copilot e Claude) para geração de código, refatoração, revisão e
+                  documentação.
                 </li>
               </ul>
               <ul class="chips chips--soft" role="list" aria-label="Tecnologias">
@@ -1964,7 +1935,7 @@
               <header class="job__head">
                 <span class="job__mono" aria-hidden="true">N</span>
                 <div class="job__titles">
-                  <h3 class="job__role">Cofundador e Desenvolvedor Front-End</h3>
+                  <h3 class="job__role">Cofundador e Tech Lead Full Stack</h3>
                   <p class="job__org">NotePay · Fintech SaaS B2B</p>
                 </div>
                 <p class="job__tags">
@@ -1975,20 +1946,35 @@
               </header>
               <ul class="job__bullets">
                 <li>
-                  Construí do zero a plataforma web e o app mobile, com arquitetura feature-based e Clean Architecture,
-                  liderando uma pequena equipe.
+                  Construí a plataforma do zero, de ponta a ponta: APIs REST em Node.js, front-end web em Next.js e apps
+                  iOS e Android em React Native, definindo arquitetura, stack e padrões de código e liderando uma
+                  pequena equipe.
                 </li>
-                <li>Melhorei a performance em até 40% com otimização de bundle, code splitting e lazy loading.</li>
                 <li>
-                  Integrei a API da OpenAI para ler notas fiscais automaticamente, eliminando o lançamento manual de
+                  Modelei os dados e implementei as regras de negócio de gestão de despesas em uma única API, que atende
+                  a web e os apps.
+                </li>
+                <li>
+                  Desenvolvi o scanner de notas fiscais e recibos com a API da OpenAI, eliminando o lançamento manual de
                   despesas.
                 </li>
                 <li>
-                  Montei os pipelines de CI/CD em GitHub Actions e publiquei os apps iOS e Android com EAS Build e
+                  Melhorei a performance em até 40% com otimização de bundle, code splitting, lazy loading e ajustes de
+                  renderização, medindo com Lighthouse e Core Web Vitals.
+                </li>
+                <li>
+                  Usei SSR, ISR e Server Components do Next.js para reduzir o tempo de carregamento e melhorar o SEO das
+                  páginas públicas.
+                </li>
+                <li>
+                  Automatizei o deploy com CI/CD em GitHub Actions e publiquei os apps nas lojas com EAS Build e
                   Fastlane.
                 </li>
               </ul>
               <ul class="chips chips--soft" role="list" aria-label="Tecnologias">
+                <li class="chip">
+                  <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-nodedotjs" /></svg>Node.js
+                </li>
                 <li class="chip">
                   <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-nextdotjs" /></svg>Next.js
                 </li>
@@ -2017,7 +2003,7 @@
                 <span class="job__mono" aria-hidden="true">S</span>
                 <div class="job__titles">
                   <h3 class="job__role">Desenvolvedor Full Stack</h3>
-                  <p class="job__org">Soufer Industrial</p>
+                  <p class="job__org">Soufer Industrial · Digitalização de processos industriais</p>
                 </div>
                 <p class="job__tags">
                   <span class="pill-tag"
@@ -2032,15 +2018,15 @@
                 </li>
                 <li>
                   Criei app em React Native integrado ao SAP para controle de estoque em tempo real, trocando contagens
-                  manuais por leitura de código de barras.
+                  manuais por leitura de código de barras sincronizada com o ERP.
                 </li>
                 <li>
                   Construí plataforma web em React e MUI com dashboards em tempo real para monitorar balanças
                   industriais, usada diariamente pela fábrica.
                 </li>
                 <li>
-                  Desenvolvi portal interno de chamados de RH com APIs REST em Node.js e Express e modelagem de dados em
-                  MongoDB.
+                  Desenvolvi portal interno de chamados de RH com APIs REST em Node.js e Express, dados em MongoDB e
+                  front-end em React.
                 </li>
               </ul>
               <ul class="chips chips--soft" role="list" aria-label="Tecnologias">
@@ -2076,7 +2062,7 @@
                 <p class="job__tags">
                   <span class="pill-tag"
                     ><time datetime="2020-01">01/2020</time> – <time datetime="2021-12">12/2021</time></span
-                  ><span class="pill-tag">Ribeirão Preto</span>
+                  ><span class="pill-tag">Ribeirão Preto · presencial</span>
                 </p>
               </header>
               <ul class="job__bullets">
@@ -2137,7 +2123,7 @@
             Procurando um dev full stack sênior para o seu time? Vamos conversar.
           </h2>
           <p class="contact__lead">
-            Disponível para vagas full stack, front-end ou mobile: remotas, híbridas ou presenciais.
+            Disponibilidade imediata para vagas full stack, front-end ou mobile: remotas, híbridas ou presenciais.
           </p>
           <button
             type="button"
@@ -2338,17 +2324,19 @@
         <section class="dialog__block">
           <h3 class="label">O projeto</h3>
           <p class="dialog__lead">
-            O FlashDog é uma plataforma de transporte pet em produção, usada por milhares de tutores, com cerca de 2.500
-            corridas por mês. O produto reúne uma API própria com atualizações em tempo real, aplicativos para tutores e
-            motoristas, painéis web para parceiros e operação e um PWA em Next.js.
+            O FlashDog é um serviço de táxi pet que leva cães e gatos a banho, consultas veterinárias, creches e hotéis.
+            Está em produção em Ribeirão Preto e São José do Rio Preto, com milhares de tutores atendidos e cerca de
+            2.500 corridas por mês. O produto reúne uma API própria com atualizações em tempo real, aplicativos para
+            tutores e motoristas, painéis web para parceiros e operação e um PWA em Next.js.
           </p>
         </section>
         <section class="dialog__block">
           <h3 class="label">Meu papel</h3>
           <p>
             Desenvolvedor full stack do produto inteiro: modelagem de dados e API monolítica em Node.js, Express e
-            MongoDB, comunicação em tempo real com Socket.IO, 6 front-ends web e mobile, infraestrutura na Render e na
-            Vercel e publicação dos apps com EAS Update. Tudo em cerca de 1 ano e 3 meses.
+            MongoDB, com as regras de agendamento, precificação e pagamento das corridas, comunicação em tempo real com
+            Socket.IO, 6 front-ends web e mobile, infraestrutura na Render e na Vercel e publicação dos apps com EAS
+            Update, entre 10/2025 e 11/2026.
           </p>
         </section>
         <section class="dialog__block">
@@ -2434,7 +2422,7 @@
               <dd>Milhares</dd>
             </div>
             <div class="result">
-              <dt>commits em ~1 ano e 3 meses</dt>
+              <dt>commits em cerca de 13 meses</dt>
               <dd>950+</dd>
             </div>
             <div class="result">
@@ -2551,10 +2539,11 @@
         <section class="dialog__block">
           <h3 class="label">Meu papel</h3>
           <p>
-            Cofundador e líder técnico da plataforma web e do app. Construí do zero a aplicação web (Next.js, React,
-            TypeScript) e o app mobile (React Native), integrei a API da OpenAI ao produto, montei os pipelines de CI/CD
-            e defini arquitetura, stack e padrões de código, liderando uma pequena equipe. Também conduzi o design do
-            produto no Figma, do protótipo à versão final.
+            Cofundador e Tech Lead Full Stack. Construí a plataforma do zero, de ponta a ponta: APIs REST em Node.js com
+            a modelagem de dados e as regras de negócio, a aplicação web (Next.js, React, TypeScript) e os apps iOS e
+            Android (React Native). Integrei a API da OpenAI, montei os pipelines de CI/CD e defini arquitetura, stack e
+            padrões de código, liderando uma pequena equipe. Também conduzi o design do produto no Figma, do protótipo à
+            versão final.
           </p>
         </section>
         <section class="dialog__block">
@@ -2610,6 +2599,22 @@
             <li class="challenge">
               <span class="challenge__n" aria-hidden="true">04</span>
               <div>
+                <h4 class="challenge__title">Uma API para a web e os apps</h4>
+                <p class="challenge__problem">
+                  As regras de gestão de despesas precisavam ser as mesmas no painel web e nos apps.
+                </p>
+                <p class="challenge__solution">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check-circle" /></svg
+                  ><span
+                    ><span class="sr-only">Solução: </span>Dados modelados e regras de negócio centralizados em uma
+                    única API REST em Node.js, consumida pela web e pelo mobile.</span
+                  >
+                </p>
+              </div>
+            </li>
+            <li class="challenge">
+              <span class="challenge__n" aria-hidden="true">05</span>
+              <div>
                 <h4 class="challenge__title">Arquitetura que escala com o time</h4>
                 <p class="challenge__problem">Uma equipe pequena precisava entregar rápido sem perder consistência.</p>
                 <p class="challenge__solution">
@@ -2622,7 +2627,7 @@
               </div>
             </li>
             <li class="challenge">
-              <span class="challenge__n" aria-hidden="true">05</span>
+              <span class="challenge__n" aria-hidden="true">06</span>
               <div>
                 <h4 class="challenge__title">Publicação contínua nas lojas</h4>
                 <p class="challenge__problem">
@@ -2663,6 +2668,9 @@
         <section class="dialog__block">
           <h3 class="label">Stack</h3>
           <ul class="chips" role="list">
+            <li class="chip">
+              <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-nodedotjs" /></svg>Node.js
+            </li>
             <li class="chip">
               <svg class="logo" aria-hidden="true" focusable="false"><use href="#si-nextdotjs" /></svg>Next.js
             </li>
